@@ -1,7 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Note: alternative approach to caching
+  // experimental: {
+  //   useCache: true,
+  // },
 };
 
 export default nextConfig;
